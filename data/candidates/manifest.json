@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "total_candidates": 1099,
+  "total_candidates": 1104,
   "partitions": [
     {
       "file": "2026-11.jsonl",
-      "records": 1099,
-      "sha256": "23f49ff7b461eab847426d3b5d9a0cd7084f2c5a136a42c473482af35b0eb8f1"
+      "records": 1104,
+      "sha256": "2ae15c7154361bb1731bb86f105c5c5b4ad77fdd2b9c5a70351717fc24170e5e"
     }
   ]
 }
