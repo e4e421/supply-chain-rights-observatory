@@ -1,53 +1,57 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T12:43:52Z",
-  "last_attempted_collection": "2026-12-03T12:43:52Z",
-  "last_successful_collection": "2026-12-03T12:43:52Z",
-  "last_new_archived_at": "2026-12-03T12:43:52Z",
+  "generated_at": "2026-12-04T11:07:36Z",
+  "last_attempted_collection": "2026-12-04T11:07:36Z",
+  "last_successful_collection": "2026-12-04T11:07:36Z",
+  "last_new_archived_at": "2026-12-04T11:07:36Z",
   "status": "partial",
   "sources": [
     {
       "id": "eu-policy",
       "name": "EU due diligence & supply chain law",
       "type": "news",
-      "status": "ok",
-      "last_attempt": "2026-12-03T12:43:52Z",
+      "status": "failed",
+      "last_attempt": "2026-12-04T11:07:36Z",
       "items": 0,
-      "received_items": 32,
-      "consecutive_failures": 0,
+      "http_status": 503,
+      "failure_kind": "http_error",
+      "consecutive_failures": 1,
       "last_successful_attempt": "2026-12-03T12:43:52Z"
     },
     {
       "id": "forced-labour",
       "name": "European forced labour & product rules",
       "type": "news",
-      "status": "ok",
-      "last_attempt": "2026-12-03T12:43:52Z",
-      "items": 44,
-      "received_items": 100,
-      "consecutive_failures": 0,
+      "status": "failed",
+      "last_attempt": "2026-12-04T11:07:36Z",
+      "items": 0,
+      "http_status": 503,
+      "failure_kind": "http_error",
+      "consecutive_failures": 1,
       "last_successful_attempt": "2026-12-03T12:43:52Z"
     },
     {
       "id": "worker-rights",
       "name": "Supply chain worker rights & conditions",
       "type": "news",
-      "status": "ok",
-      "last_attempt": "2026-12-03T12:43:52Z",
-      "items": 5,
-      "received_items": 74,
-      "consecutive_failures": 0,
+      "status": "failed",
+      "last_attempt": "2026-12-04T11:07:36Z",
+      "items": 0,
+      "http_status": 503,
+      "failure_kind": "http_error",
+      "consecutive_failures": 1,
       "last_successful_attempt": "2026-12-03T12:43:52Z"
     },
     {
       "id": "remedy",
       "name": "Grievances, unions & remedy",
       "type": "news",
-      "status": "ok",
-      "last_attempt": "2026-12-03T12:43:52Z",
-      "items": 4,
-      "received_items": 20,
-      "consecutive_failures": 0,
+      "status": "failed",
+      "last_attempt": "2026-12-04T11:07:36Z",
+      "items": 0,
+      "http_status": 503,
+      "failure_kind": "http_error",
+      "consecutive_failures": 1,
       "last_successful_attempt": "2026-12-03T12:43:52Z"
     },
     {
@@ -55,22 +59,23 @@
       "name": "Business & human rights monitors",
       "type": "news",
       "status": "failed",
-      "last_attempt": "2026-12-03T12:43:52Z",
+      "last_attempt": "2026-12-04T11:07:36Z",
       "items": 0,
-      "http_status": 429,
-      "failure_kind": "rate_limited",
-      "consecutive_failures": 1,
+      "http_status": 503,
+      "failure_kind": "http_error",
+      "consecutive_failures": 2,
       "last_successful_attempt": "2026-12-02T08:06:23Z"
     },
     {
       "id": "oecd-ilo",
       "name": "ILO & OECD responsible business conduct",
       "type": "news",
-      "status": "ok",
-      "last_attempt": "2026-12-03T12:43:52Z",
-      "items": 4,
-      "received_items": 100,
-      "consecutive_failures": 0,
+      "status": "failed",
+      "last_attempt": "2026-12-04T11:07:36Z",
+      "items": 0,
+      "http_status": 503,
+      "failure_kind": "http_error",
+      "consecutive_failures": 1,
       "last_successful_attempt": "2026-12-03T12:43:52Z"
     },
     {
@@ -78,22 +83,22 @@
       "name": "European Commission · Press Corner",
       "type": "official",
       "status": "ok",
-      "last_attempt": "2026-12-03T12:43:52Z",
-      "items": 0,
+      "last_attempt": "2026-12-04T11:07:36Z",
+      "items": 1,
       "feed_url": "https://ec.europa.eu/commission/presscorner/api/rss?language=en",
       "reuse_url": "https://commission.europa.eu/legal-notice_en",
       "reuse_basis": "CC BY 4.0",
       "received_items": 10,
       "usable_items": 10,
       "consecutive_failures": 0,
-      "last_successful_attempt": "2026-12-03T12:43:52Z"
+      "last_successful_attempt": "2026-12-04T11:07:36Z"
     },
     {
       "id": "eur-lex-oj-l",
       "name": "EUR-Lex · Official Journal L",
       "type": "official",
       "status": "ok",
-      "last_attempt": "2026-12-03T12:43:52Z",
+      "last_attempt": "2026-12-04T11:07:36Z",
       "items": 2,
       "feed_url": "https://eur-lex.europa.eu/EN/display-feed.rss?rssId=222",
       "reuse_url": "https://eur-lex.europa.eu/content/legal-notice/legal-notice.html?locale=en",
@@ -101,14 +106,14 @@
       "received_items": 80,
       "usable_items": 80,
       "consecutive_failures": 0,
-      "last_successful_attempt": "2026-12-03T12:43:52Z"
+      "last_successful_attempt": "2026-12-04T11:07:36Z"
     },
     {
       "id": "eurostat-social-news",
       "name": "Eurostat · Population and social conditions releases",
       "type": "official",
       "status": "ok",
-      "last_attempt": "2026-12-03T12:43:52Z",
+      "last_attempt": "2026-12-04T11:07:36Z",
       "items": 1,
       "feed_url": "https://ec.europa.eu/eurostat/en/search?_estatsearchportlet_WAR_estatsearchportlet_collection=CAT_PREREL&_estatsearchportlet_WAR_estatsearchportlet_theme=PER_POPSOC&p_p_id=estatsearchportlet_WAR_estatsearchportlet&p_p_lifecycle=2&p_p_mode=view&p_p_resource_id=atom&p_p_state=maximized",
       "reuse_url": "https://ec.europa.eu/eurostat/help/copyright-notice",
@@ -116,55 +121,81 @@
       "received_items": 11,
       "usable_items": 11,
       "consecutive_failures": 0,
-      "last_successful_attempt": "2026-12-03T12:43:52Z"
+      "last_successful_attempt": "2026-12-04T11:07:36Z"
     },
     {
       "id": "academic-hrdd",
       "name": "Research: HRDD & supplier governance",
       "type": "academic",
       "status": "ok",
-      "last_attempt": "2026-12-03T12:43:52Z",
+      "last_attempt": "2026-12-04T11:07:36Z",
       "items": 0,
       "received_items": 75,
       "consecutive_failures": 0,
-      "last_successful_attempt": "2026-12-03T12:43:52Z"
+      "last_successful_attempt": "2026-12-04T11:07:36Z"
     },
     {
       "id": "academic-labour",
       "name": "Research: social sustainability & labour",
       "type": "academic",
-      "status": "failed",
-      "last_attempt": "2026-12-03T12:43:52Z",
+      "status": "ok",
+      "last_attempt": "2026-12-04T11:07:36Z",
       "items": 0,
-      "http_status": 429,
-      "failure_kind": "rate_limited",
-      "consecutive_failures": 1,
-      "last_successful_attempt": "2026-12-02T08:06:23Z"
+      "received_items": 75,
+      "consecutive_failures": 0,
+      "last_successful_attempt": "2026-12-04T11:07:36Z"
     },
     {
       "id": "openalex-human-rights",
       "name": "Research: human rights and global value chains",
       "type": "academic",
-      "status": "ok",
-      "last_attempt": "2026-12-03T12:43:52Z",
-      "items": 24,
-      "received_items": 50,
-      "consecutive_failures": 0,
+      "status": "failed",
+      "last_attempt": "2026-12-04T11:07:36Z",
+      "items": 0,
+      "http_status": 429,
+      "failure_kind": "rate_limited",
+      "consecutive_failures": 1,
       "last_successful_attempt": "2026-12-03T12:43:52Z"
     },
     {
       "id": "openalex-supplier-governance",
       "name": "Research: supplier governance and labour standards",
       "type": "academic",
-      "status": "ok",
-      "last_attempt": "2026-12-03T12:43:52Z",
-      "items": 28,
-      "received_items": 50,
-      "consecutive_failures": 0,
+      "status": "failed",
+      "last_attempt": "2026-12-04T11:07:36Z",
+      "items": 0,
+      "http_status": 429,
+      "failure_kind": "rate_limited",
+      "consecutive_failures": 1,
       "last_successful_attempt": "2026-12-03T12:43:52Z"
     }
   ],
   "items": [
+    {
+      "title": "Commission proposes €800,000 from the European Globalisation Adjustment Fund to support 200 dismissed wood industry workers in Finland",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2695",
+      "canonical_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2695",
+      "published_at": "2026-12-04T07:31:37Z",
+      "source": "European Commission · Press Corner",
+      "source_id": "ec-press-corner",
+      "publisher_hint": "European Commission",
+      "publisher_provenance": "official_feed_metadata",
+      "publisher_verified": false,
+      "kind": "discovery",
+      "evidence_status": "Unverified discovery",
+      "topics": [
+        "other"
+      ],
+      "description": "Publication metadata from an official feed.",
+      "screening_version": "keywords-2.1.1",
+      "screening_status": "candidate_relevant",
+      "screening_reason": "incomplete_context",
+      "first_seen": "2026-12-04T11:07:36Z",
+      "retrieved_at": "2026-12-04T11:07:36Z",
+      "pipeline_version": "collector-2026.11",
+      "original_language": "en",
+      "id": "bdd2c3ddb01a028d17"
+    },
     {
       "title": "Human Rights and Networks, Platforms, and Utilities: Positive Rights Connections",
       "url": "https://doi.org/10.1017/9781009775632.006",
@@ -212,7 +243,7 @@
       "screening_status": "candidate_relevant",
       "screening_reason": "incomplete_context",
       "first_seen": "2026-12-03T12:43:52Z",
-      "retrieved_at": "2026-12-03T12:43:52Z",
+      "retrieved_at": "2026-12-04T11:07:36Z",
       "pipeline_version": "collector-2026.11",
       "original_language": "en",
       "id": "8634ceff3e21e481c6"
@@ -287,7 +318,7 @@
       "screening_status": "candidate_relevant",
       "screening_reason": "incomplete_context",
       "first_seen": "2026-12-03T12:43:52Z",
-      "retrieved_at": "2026-12-03T12:43:52Z",
+      "retrieved_at": "2026-12-04T11:07:36Z",
       "pipeline_version": "collector-2026.11",
       "original_language": "en",
       "id": "09149c1385b4591946"
@@ -5711,7 +5742,7 @@
       "screening_status": "candidate_relevant",
       "screening_reason": "incomplete_context",
       "first_seen": "2026-11-11T17:12:12Z",
-      "retrieved_at": "2026-12-03T12:43:52Z",
+      "retrieved_at": "2026-12-04T11:07:36Z",
       "pipeline_version": "collector-2026.11",
       "original_language": "en",
       "id": "0faa2d922ec796cbcc"
@@ -6553,70 +6584,49 @@
       "pipeline_version": "collector-2026.11",
       "original_language": null,
       "id": "2846680c87e8070d77"
-    },
-    {
-      "title": "Sustainable management: business and human rights issues in Thailand",
-      "url": "https://doi.org/10.3389/frsus.2026.1909590",
-      "published_at": "2026-08-13T00:00:00Z",
-      "source": "OpenAlex · Research: human rights and global value chains",
-      "source_id": "openalex-human-rights",
-      "discovery_query_id": "openalex-human-rights",
-      "publisher_hint": "Frontiers in Sustainability",
-      "publisher_verified": false,
-      "canonical_url": null,
-      "publisher_provenance": "openalex_source_venue_metadata",
-      "kind": "academic",
-      "evidence_status": "Bibliographic record",
-      "topics": [
-        "research"
-      ],
-      "doi": "10.3389/frsus.2026.1909590",
-      "screening_version": "keywords-2.1.1",
-      "screening_status": "candidate_relevant",
-      "screening_reason": "incomplete_context",
-      "description": "OpenAlex bibliographic lead. Verify the DOI, publisher record and peer-review status independently.",
-      "first_seen": "2026-11-08T16:39:15Z",
-      "retrieved_at": "2026-12-03T12:43:52Z",
-      "pipeline_version": "collector-2026.11",
-      "original_language": null,
-      "id": "1e383fd752b9cfe22c"
     }
   ],
   "warnings": [
+    "eu-policy: HTTPError (see source connectivity and format)",
+    "forced-labour: HTTPError (see source connectivity and format)",
+    "worker-rights: HTTPError (see source connectivity and format)",
+    "remedy: HTTPError (see source connectivity and format)",
     "accountability: HTTPError (see source connectivity and format)",
-    "academic-labour: HTTPError (see source connectivity and format)"
+    "oecd-ilo: HTTPError (see source connectivity and format)",
+    "openalex-human-rights: HTTPError (see source connectivity and format)",
+    "openalex-supplier-governance: HTTPError (see source connectivity and format)"
   ],
   "retrieval_quality": {
     "screening_version": "keywords-2.1.1",
-    "candidate_count": 264,
-    "accepted_observations": 112,
-    "excluded_observations": 152,
-    "received_items": 602,
-    "unique_accepted_observations": 104,
-    "duplicate_observations": 8,
-    "new_archived_records": 12,
+    "candidate_count": 97,
+    "accepted_observations": 4,
+    "excluded_observations": 93,
+    "received_items": 251,
+    "unique_accepted_observations": 4,
+    "duplicate_observations": 0,
+    "new_archived_records": 1,
     "retained_records": 240,
-    "academic_records_accepted": 52,
+    "academic_records_accepted": 0,
     "source_counts": [
       {
         "id": "eu-policy",
-        "status": "ok",
+        "status": "failed",
         "items": 0
       },
       {
         "id": "forced-labour",
-        "status": "ok",
-        "items": 44
+        "status": "failed",
+        "items": 0
       },
       {
         "id": "worker-rights",
-        "status": "ok",
-        "items": 5
+        "status": "failed",
+        "items": 0
       },
       {
         "id": "remedy",
-        "status": "ok",
-        "items": 4
+        "status": "failed",
+        "items": 0
       },
       {
         "id": "accountability",
@@ -6625,13 +6635,13 @@
       },
       {
         "id": "oecd-ilo",
-        "status": "ok",
-        "items": 4
+        "status": "failed",
+        "items": 0
       },
       {
         "id": "ec-press-corner",
         "status": "ok",
-        "items": 0
+        "items": 1
       },
       {
         "id": "eur-lex-oj-l",
@@ -6650,21 +6660,21 @@
       },
       {
         "id": "academic-labour",
-        "status": "failed",
+        "status": "ok",
         "items": 0
       },
       {
         "id": "openalex-human-rights",
-        "status": "ok",
-        "items": 24
+        "status": "failed",
+        "items": 0
       },
       {
         "id": "openalex-supplier-governance",
-        "status": "ok",
-        "items": 28
+        "status": "failed",
+        "items": 0
       }
     ],
-    "candidate_archive_total": 1287,
+    "candidate_archive_total": 1315,
     "scope": "bounded news, official feed and bibliographic result windows"
   }
 }
