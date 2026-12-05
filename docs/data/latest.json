@@ -1,89 +1,83 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T03:41:57Z",
-  "last_attempted_collection": "2026-12-05T03:41:57Z",
-  "last_successful_collection": "2026-12-05T03:41:57Z",
-  "last_new_archived_at": "2026-12-05T03:41:57Z",
+  "generated_at": "2026-12-05T18:50:23Z",
+  "last_attempted_collection": "2026-12-05T18:50:23Z",
+  "last_successful_collection": "2026-12-05T18:50:23Z",
+  "last_new_archived_at": "2026-12-05T18:50:23Z",
   "status": "partial",
   "sources": [
     {
       "id": "eu-policy",
       "name": "EU due diligence & supply chain law",
       "type": "news",
-      "status": "failed",
-      "last_attempt": "2026-12-05T03:41:57Z",
-      "items": 0,
-      "http_status": 503,
-      "failure_kind": "http_error",
-      "consecutive_failures": 2,
-      "last_successful_attempt": "2026-12-03T12:43:52Z"
+      "status": "ok",
+      "last_attempt": "2026-12-05T18:50:23Z",
+      "items": 27,
+      "received_items": 100,
+      "consecutive_failures": 0,
+      "last_successful_attempt": "2026-12-05T18:50:23Z"
     },
     {
       "id": "forced-labour",
       "name": "European forced labour & product rules",
       "type": "news",
-      "status": "failed",
-      "last_attempt": "2026-12-05T03:41:57Z",
-      "items": 0,
-      "http_status": 503,
-      "failure_kind": "http_error",
-      "consecutive_failures": 2,
-      "last_successful_attempt": "2026-12-03T12:43:52Z"
+      "status": "ok",
+      "last_attempt": "2026-12-05T18:50:23Z",
+      "items": 40,
+      "received_items": 100,
+      "consecutive_failures": 0,
+      "last_successful_attempt": "2026-12-05T18:50:23Z"
     },
     {
       "id": "worker-rights",
       "name": "Supply chain worker rights & conditions",
       "type": "news",
-      "status": "failed",
-      "last_attempt": "2026-12-05T03:41:57Z",
-      "items": 0,
-      "http_status": 503,
-      "failure_kind": "http_error",
-      "consecutive_failures": 2,
-      "last_successful_attempt": "2026-12-03T12:43:52Z"
+      "status": "ok",
+      "last_attempt": "2026-12-05T18:50:23Z",
+      "items": 4,
+      "received_items": 74,
+      "consecutive_failures": 0,
+      "last_successful_attempt": "2026-12-05T18:50:23Z"
     },
     {
       "id": "remedy",
       "name": "Grievances, unions & remedy",
       "type": "news",
-      "status": "failed",
-      "last_attempt": "2026-12-05T03:41:57Z",
-      "items": 0,
-      "http_status": 503,
-      "failure_kind": "http_error",
-      "consecutive_failures": 2,
-      "last_successful_attempt": "2026-12-03T12:43:52Z"
+      "status": "ok",
+      "last_attempt": "2026-12-05T18:50:23Z",
+      "items": 6,
+      "received_items": 79,
+      "consecutive_failures": 0,
+      "last_successful_attempt": "2026-12-05T18:50:23Z"
     },
     {
       "id": "accountability",
       "name": "Business & human rights monitors",
       "type": "news",
-      "status": "failed",
-      "last_attempt": "2026-12-05T03:41:57Z",
-      "items": 0,
-      "http_status": 503,
-      "failure_kind": "http_error",
-      "consecutive_failures": 3,
-      "last_successful_attempt": "2026-12-02T08:06:23Z"
+      "status": "ok",
+      "last_attempt": "2026-12-05T18:50:23Z",
+      "items": 3,
+      "received_items": 100,
+      "consecutive_failures": 0,
+      "last_successful_attempt": "2026-12-05T18:50:23Z"
     },
     {
       "id": "oecd-ilo",
       "name": "ILO & OECD responsible business conduct",
       "type": "news",
-      "status": "failed",
-      "last_attempt": "2026-12-05T03:41:57Z",
-      "items": 0,
-      "http_status": 503,
-      "failure_kind": "http_error",
-      "consecutive_failures": 2,
-      "last_successful_attempt": "2026-12-03T12:43:52Z"
+      "status": "ok",
+      "last_attempt": "2026-12-05T18:50:23Z",
+      "items": 6,
+      "received_items": 100,
+      "consecutive_failures": 0,
+      "last_successful_attempt": "2026-12-05T18:50:23Z"
     },
     {
       "id": "ec-press-corner",
       "name": "European Commission · Press Corner",
       "type": "official",
       "status": "ok",
-      "last_attempt": "2026-12-05T03:41:57Z",
+      "last_attempt": "2026-12-05T18:50:23Z",
       "items": 0,
       "feed_url": "https://ec.europa.eu/commission/presscorner/api/rss?language=en",
       "reuse_url": "https://commission.europa.eu/legal-notice_en",
@@ -91,14 +85,14 @@
       "received_items": 10,
       "usable_items": 10,
       "consecutive_failures": 0,
-      "last_successful_attempt": "2026-12-05T03:41:57Z"
+      "last_successful_attempt": "2026-12-05T18:50:23Z"
     },
     {
       "id": "eur-lex-oj-l",
       "name": "EUR-Lex · Official Journal L",
       "type": "official",
       "status": "ok",
-      "last_attempt": "2026-12-05T03:41:57Z",
+      "last_attempt": "2026-12-05T18:50:23Z",
       "items": 2,
       "feed_url": "https://eur-lex.europa.eu/EN/display-feed.rss?rssId=222",
       "reuse_url": "https://eur-lex.europa.eu/content/legal-notice/legal-notice.html?locale=en",
@@ -106,14 +100,14 @@
       "received_items": 80,
       "usable_items": 80,
       "consecutive_failures": 0,
-      "last_successful_attempt": "2026-12-05T03:41:57Z"
+      "last_successful_attempt": "2026-12-05T18:50:23Z"
     },
     {
       "id": "eurostat-social-news",
       "name": "Eurostat · Population and social conditions releases",
       "type": "official",
       "status": "ok",
-      "last_attempt": "2026-12-05T03:41:57Z",
+      "last_attempt": "2026-12-05T18:50:23Z",
       "items": 1,
       "feed_url": "https://ec.europa.eu/eurostat/en/search?_estatsearchportlet_WAR_estatsearchportlet_collection=CAT_PREREL&_estatsearchportlet_WAR_estatsearchportlet_theme=PER_POPSOC&p_p_id=estatsearchportlet_WAR_estatsearchportlet&p_p_lifecycle=2&p_p_mode=view&p_p_resource_id=atom&p_p_state=maximized",
       "reuse_url": "https://ec.europa.eu/eurostat/help/copyright-notice",
@@ -121,28 +115,29 @@
       "received_items": 11,
       "usable_items": 11,
       "consecutive_failures": 0,
-      "last_successful_attempt": "2026-12-05T03:41:57Z"
+      "last_successful_attempt": "2026-12-05T18:50:23Z"
     },
     {
       "id": "academic-hrdd",
       "name": "Research: HRDD & supplier governance",
       "type": "academic",
       "status": "ok",
-      "last_attempt": "2026-12-05T03:41:57Z",
+      "last_attempt": "2026-12-05T18:50:23Z",
       "items": 0,
       "received_items": 75,
       "consecutive_failures": 0,
-      "last_successful_attempt": "2026-12-05T03:41:57Z"
+      "last_successful_attempt": "2026-12-05T18:50:23Z"
     },
     {
       "id": "academic-labour",
       "name": "Research: social sustainability & labour",
       "type": "academic",
-      "status": "ok",
-      "last_attempt": "2026-12-05T03:41:57Z",
+      "status": "failed",
+      "last_attempt": "2026-12-05T18:50:23Z",
       "items": 0,
-      "received_items": 75,
-      "consecutive_failures": 0,
+      "http_status": 429,
+      "failure_kind": "rate_limited",
+      "consecutive_failures": 1,
       "last_successful_attempt": "2026-12-05T03:41:57Z"
     },
     {
@@ -150,22 +145,22 @@
       "name": "Research: human rights and global value chains",
       "type": "academic",
       "status": "ok",
-      "last_attempt": "2026-12-05T03:41:57Z",
+      "last_attempt": "2026-12-05T18:50:23Z",
       "items": 24,
       "received_items": 50,
       "consecutive_failures": 0,
-      "last_successful_attempt": "2026-12-05T03:41:57Z"
+      "last_successful_attempt": "2026-12-05T18:50:23Z"
     },
     {
       "id": "openalex-supplier-governance",
       "name": "Research: supplier governance and labour standards",
       "type": "academic",
       "status": "ok",
-      "last_attempt": "2026-12-05T03:41:57Z",
+      "last_attempt": "2026-12-05T18:50:23Z",
       "items": 26,
       "received_items": 50,
       "consecutive_failures": 0,
-      "last_successful_attempt": "2026-12-05T03:41:57Z"
+      "last_successful_attempt": "2026-12-05T18:50:23Z"
     }
   ],
   "items": [
@@ -195,6 +190,112 @@
       "id": "bdd2c3ddb01a028d17"
     },
     {
+      "title": "Ending child labour in supply chains - International Labour Organization",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUzh6bzBOdE5HUXFWS1NxYzhxbmhJWVluZ2pfRl9xUUZ0SzgweGFiUjBuNFh1dkRCWTFhMEswelpSZl9hbTJPRGoybTAtYzNLVXhDWVk0MzYyYlNZeWpKLTRyRi1uTmFrbWxBRXdrNW15clk2ZGJmVzY0UGFia3liRG0yaVo0NF9uQkNhUVB2cS03bEFxeTBnV1FFYmJCT2FtUHlSTVN6M1BPeE9xMkFTdWlKMzVaZFptMDk4YWZwQ2JGLUF4SE5JckR4M21EQmVwM21VV0VlTWdra3k1?oc=5",
+      "published_at": "2026-12-03T20:31:14Z",
+      "source": "ILO & OECD responsible business conduct",
+      "source_id": "oecd-ilo",
+      "discovery_query_id": "oecd-ilo",
+      "publisher_hint": "International Labour Organization",
+      "publisher_provenance": "google_news_rss_unverified",
+      "publisher_verified": false,
+      "canonical_url": null,
+      "kind": "discovery",
+      "evidence_status": "Unverified discovery",
+      "topics": [
+        "forced-labour",
+        "network",
+        "policy"
+      ],
+      "description": "News lead collected from a public feed.",
+      "screening_version": "keywords-2.1.1",
+      "screening_status": "candidate_relevant",
+      "screening_reason": "supply_and_labour_context",
+      "first_seen": "2026-12-05T18:50:23Z",
+      "retrieved_at": "2026-12-05T18:50:23Z",
+      "pipeline_version": "collector-2026.11",
+      "original_language": null,
+      "id": "4ab9eb6a6c1548759d"
+    },
+    {
+      "title": "National Project Coordinator - International Labour Organization",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8taXFORUNtejdtQjE4NFJGVlV0MXgxeHZZbjA3SEptT1NIVUpETGdmNndvX1NzZ2QwNV95YnRNXy1yQzRrcjNyTDRFTDJlaUV4dHBLZ1VqS2lFLUNtZ2lPMF9QLS1VZGk0VEhicjdXa2V3aER5?oc=5",
+      "published_at": "2026-12-03T19:19:24Z",
+      "source": "ILO & OECD responsible business conduct",
+      "source_id": "oecd-ilo",
+      "discovery_query_id": "oecd-ilo",
+      "publisher_hint": "International Labour Organization",
+      "publisher_provenance": "google_news_rss_unverified",
+      "publisher_verified": false,
+      "canonical_url": null,
+      "kind": "discovery",
+      "evidence_status": "Unverified discovery",
+      "topics": [
+        "policy"
+      ],
+      "description": "News lead collected from a public feed.",
+      "screening_version": "keywords-2.1.1",
+      "screening_status": "candidate_relevant",
+      "screening_reason": "incomplete_context",
+      "first_seen": "2026-12-05T18:50:23Z",
+      "retrieved_at": "2026-12-05T18:50:23Z",
+      "pipeline_version": "collector-2026.11",
+      "original_language": null,
+      "id": "677650c992865beaa7"
+    },
+    {
+      "title": "Social Media and Content Officer - Business and Human Rights Centre",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNW8tYldSWFhsbVlYSEtKNkpFTmQ2akVRaHZZM0RnMExiSnB5ajhPdjRvM2RWZUhsU3RVRlVqa3k1c09hUWw5RTBGQUx2UjNRSW1femRsSDVJSVM5ZGtrUzBQQVV6T25LUm9RVGwxc2tJNkVzc0w3NEtnQVhnaW5JV1Z4X2E?oc=5",
+      "published_at": "2026-12-03T09:51:42Z",
+      "source": "Business & human rights monitors",
+      "source_id": "accountability",
+      "discovery_query_id": "accountability",
+      "publisher_hint": "Business and Human Rights Centre",
+      "publisher_provenance": "google_news_rss_unverified",
+      "publisher_verified": false,
+      "canonical_url": null,
+      "kind": "discovery",
+      "evidence_status": "Unverified discovery",
+      "topics": [
+        "worker-voice"
+      ],
+      "description": "News lead collected from a public feed.",
+      "screening_version": "keywords-2.1.1",
+      "screening_status": "candidate_relevant",
+      "screening_reason": "incomplete_context",
+      "first_seen": "2026-12-05T18:50:23Z",
+      "retrieved_at": "2026-12-05T18:50:23Z",
+      "pipeline_version": "collector-2026.11",
+      "original_language": null,
+      "id": "a759a21a95abf5f47e"
+    },
+    {
+      "title": "Joining forces – Integrated human rights and environmental due diligence as a strategic capability - ERM",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPX2hpZmNWd091VVk3a2ZZaFVFLU9uX2JtM2hnMGRFdXc3clhuLW5pY010b0pqZ1RUT2xReVVZcEJOU05jdU9VMDRCdDRjeDBxMHhLaEE1WldlSXFPNmpGMEVnaTRiR3g2dFR5QjJuV2h4UTQ1MTFjNnJMSkMwTm0tMXNsRmd1bmk2Nk9zLVdhQllVMjhHWWRkaW8yS0lTMFNlMDdzWDZYZ0FKUVd2bWlMR2RDZjVNRUhETnc4bndGLTM1TmFY?oc=5",
+      "published_at": "2026-12-02T18:00:03Z",
+      "source": "EU due diligence & supply chain law",
+      "source_id": "eu-policy",
+      "discovery_query_id": "eu-policy",
+      "publisher_hint": "ERM",
+      "publisher_provenance": "google_news_rss_unverified",
+      "publisher_verified": false,
+      "canonical_url": null,
+      "kind": "discovery",
+      "evidence_status": "Unverified discovery",
+      "topics": [
+        "policy"
+      ],
+      "description": "News lead collected from a public feed.",
+      "screening_version": "keywords-2.1.1",
+      "screening_status": "candidate_relevant",
+      "screening_reason": "governance_and_rights",
+      "first_seen": "2026-12-05T18:50:23Z",
+      "retrieved_at": "2026-12-05T18:50:23Z",
+      "pipeline_version": "collector-2026.11",
+      "original_language": null,
+      "id": "45d57072c9057cbd82"
+    },
+    {
       "title": "Human Rights and Networks, Platforms, and Utilities: Positive Rights Connections",
       "url": "https://doi.org/10.1017/9781009775632.006",
       "published_at": "2026-12-02T00:00:00Z",
@@ -216,7 +317,7 @@
       "screening_reason": "incomplete_context",
       "description": "OpenAlex bibliographic lead. Verify the DOI, publisher record and peer-review status independently.",
       "first_seen": "2026-12-03T12:43:52Z",
-      "retrieved_at": "2026-12-05T03:41:57Z",
+      "retrieved_at": "2026-12-05T18:50:23Z",
       "pipeline_version": "collector-2026.11",
       "original_language": null,
       "id": "e036571d397f4d37a5"
@@ -241,7 +342,7 @@
       "screening_status": "candidate_relevant",
       "screening_reason": "incomplete_context",
       "first_seen": "2026-12-03T12:43:52Z",
-      "retrieved_at": "2026-12-05T03:41:57Z",
+      "retrieved_at": "2026-12-05T18:50:23Z",
       "pipeline_version": "collector-2026.11",
       "original_language": "en",
       "id": "8634ceff3e21e481c6"
@@ -316,7 +417,7 @@
       "screening_status": "candidate_relevant",
       "screening_reason": "incomplete_context",
       "first_seen": "2026-12-03T12:43:52Z",
-      "retrieved_at": "2026-12-05T03:41:57Z",
+      "retrieved_at": "2026-12-05T18:50:23Z",
       "pipeline_version": "collector-2026.11",
       "original_language": "en",
       "id": "09149c1385b4591946"
@@ -553,7 +654,7 @@
       "screening_reason": "incomplete_context",
       "description": "OpenAlex bibliographic lead. Verify the DOI, publisher record and peer-review status independently.",
       "first_seen": "2026-12-03T12:43:52Z",
-      "retrieved_at": "2026-12-05T03:41:57Z",
+      "retrieved_at": "2026-12-05T18:50:23Z",
       "pipeline_version": "collector-2026.11",
       "original_language": null,
       "id": "e8e9e4e687dfd51523"
@@ -582,7 +683,7 @@
       "screening_reason": "incomplete_context",
       "description": "OpenAlex bibliographic lead. Verify the DOI, publisher record and peer-review status independently.",
       "first_seen": "2026-12-03T12:43:52Z",
-      "retrieved_at": "2026-12-05T03:41:57Z",
+      "retrieved_at": "2026-12-05T18:50:23Z",
       "pipeline_version": "collector-2026.11",
       "original_language": null,
       "id": "e82e547074e2636191"
@@ -612,7 +713,7 @@
       "screening_reason": "supply_and_labour_context",
       "description": "OpenAlex bibliographic lead. Verify the DOI, publisher record and peer-review status independently.",
       "first_seen": "2026-12-03T12:43:52Z",
-      "retrieved_at": "2026-12-05T03:41:57Z",
+      "retrieved_at": "2026-12-05T18:50:23Z",
       "pipeline_version": "collector-2026.11",
       "original_language": null,
       "id": "90301bc95bf4e34a5b"
@@ -794,7 +895,7 @@
       "screening_status": "candidate_relevant",
       "screening_reason": "incomplete_context",
       "first_seen": "2026-11-30T23:28:51Z",
-      "retrieved_at": "2026-12-03T12:43:52Z",
+      "retrieved_at": "2026-12-05T18:50:23Z",
       "pipeline_version": "collector-2026.11",
       "original_language": null,
       "id": "8f56fe0899359a2cb0"
@@ -900,7 +1001,7 @@
       "screening_reason": "supply_and_labour_context",
       "description": "OpenAlex bibliographic lead. Verify the DOI, publisher record and peer-review status independently.",
       "first_seen": "2026-12-02T08:06:23Z",
-      "retrieved_at": "2026-12-05T03:41:57Z",
+      "retrieved_at": "2026-12-05T18:50:23Z",
       "pipeline_version": "collector-2026.11",
       "original_language": null,
       "id": "3bbf2218a63e0c4b64"
@@ -980,7 +1081,7 @@
       "screening_reason": "incomplete_context",
       "description": "OpenAlex bibliographic lead. Verify the DOI, publisher record and peer-review status independently.",
       "first_seen": "2026-12-03T12:43:52Z",
-      "retrieved_at": "2026-12-05T03:41:57Z",
+      "retrieved_at": "2026-12-05T18:50:23Z",
       "pipeline_version": "collector-2026.11",
       "original_language": null,
       "id": "e0fffd123902f3d5c6"
@@ -1381,7 +1482,7 @@
       "screening_reason": "incomplete_context",
       "description": "OpenAlex bibliographic lead. Verify the DOI, publisher record and peer-review status independently.",
       "first_seen": "2026-11-26T19:42:58Z",
-      "retrieved_at": "2026-12-05T03:41:57Z",
+      "retrieved_at": "2026-12-05T18:50:23Z",
       "pipeline_version": "collector-2026.11",
       "original_language": null,
       "id": "b9c84c3c6586182acb"
@@ -1469,7 +1570,7 @@
     {
       "title": "ITF Supply Chain Guidance bridges the gap on transport worker engagement - Business and Human Rights Centre",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSlc0WjVuU1pVcmpBbmF5NWwzVXZqaTVSbEJoaGJHQ2pUSWFaMVF4U040Vk1xeXpoTjJsRldIakg1NjVJV21iZ0U2VW5xejdHdGcxNWR1WlNQaGdxdjZKMlVScHMwcURKeUhpQmFuT3ZKb0h1dER2TU9iNGFWNTBWTll3ZzloSE1nc3ZsRzlrbG9oMGFINjlxd2Z1ZHNrWEJKb0pqRVMxSHBwR2JYc1BfR2psNXA5ODlwRUE?oc=5",
-      "published_at": "2026-11-24T11:26:02Z",
+      "published_at": "2026-11-24T11:26:17Z",
       "source": "Business & human rights monitors",
       "source_id": "accountability",
       "discovery_query_id": "accountability",
@@ -1488,7 +1589,7 @@
       "screening_status": "candidate_relevant",
       "screening_reason": "supply_and_labour_context",
       "first_seen": "2026-11-24T20:43:16Z",
-      "retrieved_at": "2026-12-02T08:06:23Z",
+      "retrieved_at": "2026-12-05T18:50:23Z",
       "pipeline_version": "collector-2026.11",
       "original_language": null,
       "id": "c438d3ec939a604631"
@@ -1592,7 +1693,7 @@
       "screening_status": "candidate_relevant",
       "screening_reason": "incomplete_context",
       "first_seen": "2026-11-24T20:43:16Z",
-      "retrieved_at": "2026-12-03T12:43:52Z",
+      "retrieved_at": "2026-12-05T18:50:23Z",
       "pipeline_version": "collector-2026.11",
       "original_language": null,
       "id": "02877a7e7319a8278e"
@@ -1647,7 +1748,7 @@
       "screening_reason": "governance_and_rights",
       "description": "OpenAlex bibliographic lead. Verify the DOI, publisher record and peer-review status independently.",
       "first_seen": "2026-11-25T19:59:29Z",
-      "retrieved_at": "2026-12-05T03:41:57Z",
+      "retrieved_at": "2026-12-05T18:50:23Z",
       "pipeline_version": "collector-2026.11",
       "original_language": null,
       "id": "84c334b119f338586a"
@@ -1699,7 +1800,7 @@
       "screening_status": "candidate_relevant",
       "screening_reason": "governance_and_rights",
       "first_seen": "2026-11-26T04:13:40Z",
-      "retrieved_at": "2026-12-02T08:06:23Z",
+      "retrieved_at": "2026-12-05T18:50:23Z",
       "pipeline_version": "collector-2026.11",
       "original_language": null,
       "id": "7a852901c0ce44e1b5"
@@ -1758,34 +1859,6 @@
       "pipeline_version": "collector-2026.11",
       "original_language": null,
       "id": "9c1cbef29da1f17887"
-    },
-    {
-      "title": "New ITF guidance puts transport workers at heart of supply chain due diligence - Business and Human Rights Centre",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNLVRMSERYMWlKa3dzZHlIa0dlUjJwSFg2dTFtVkJpRklMQWNxTEdrR0pKMWhtMnNxcm9rMUxVVmNaUWJUNE0wV1JTX1R4NHB0Z0x5cXhjaFRyR2ZZdndXekc1R0l2NURhNk1tbVZ4QzFLZXhGbUxnNWJzVGJvRWw2U0lQeV9LVWhKVVlpSXpFSnNQbFhfeWtuVVRkSkVWZ3hDQVNPWWZvNG10QXNFZlJaN3I2YndQU1Eya2lRQV84TzJqUFZLU3p3QXN5bw?oc=5",
-      "published_at": "2026-11-23T13:31:43Z",
-      "source": "Business & human rights monitors",
-      "source_id": "accountability",
-      "discovery_query_id": "accountability",
-      "publisher_hint": "Business and Human Rights Centre",
-      "publisher_provenance": "google_news_rss_unverified",
-      "publisher_verified": false,
-      "canonical_url": null,
-      "kind": "discovery",
-      "evidence_status": "Unverified discovery",
-      "topics": [
-        "network",
-        "policy",
-        "worker-voice"
-      ],
-      "description": "News lead collected from a public feed.",
-      "screening_version": "keywords-2.1.1",
-      "screening_status": "candidate_relevant",
-      "screening_reason": "supply_and_labour_context",
-      "first_seen": "2026-11-23T22:06:52Z",
-      "retrieved_at": "2026-11-30T23:28:51Z",
-      "pipeline_version": "collector-2026.11",
-      "original_language": null,
-      "id": "70e3d49afe0dc2206a"
     },
     {
       "title": "Transport Union Launches Human Rights Supply Chain Guide - Wisevoter",
@@ -1892,6 +1965,34 @@
       "pipeline_version": "collector-2026.11",
       "original_language": null,
       "id": "35f2d611508e62dda0"
+    },
+    {
+      "title": "New ITF guidance puts transport workers at heart of supply chain due diligence - Business and Human Rights Centre",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNLVRMSERYMWlKa3dzZHlIa0dlUjJwSFg2dTFtVkJpRklMQWNxTEdrR0pKMWhtMnNxcm9rMUxVVmNaUWJUNE0wV1JTX1R4NHB0Z0x5cXhjaFRyR2ZZdndXekc1R0l2NURhNk1tbVZ4QzFLZXhGbUxnNWJzVGJvRWw2U0lQeV9LVWhKVVlpSXpFSnNQbFhfeWtuVVRkSkVWZ3hDQVNPWWZvNG10QXNFZlJaN3I2YndQU1Eya2lRQV84TzJqUFZLU3p3QXN5bw?oc=5",
+      "published_at": "2026-11-23T08:00:00Z",
+      "source": "Business & human rights monitors",
+      "source_id": "accountability",
+      "discovery_query_id": "accountability",
+      "publisher_hint": "Business and Human Rights Centre",
+      "publisher_provenance": "google_news_rss_unverified",
+      "publisher_verified": false,
+      "canonical_url": null,
+      "kind": "discovery",
+      "evidence_status": "Unverified discovery",
+      "topics": [
+        "network",
+        "policy",
+        "worker-voice"
+      ],
+      "description": "News lead collected from a public feed.",
+      "screening_version": "keywords-2.1.1",
+      "screening_status": "candidate_relevant",
+      "screening_reason": "supply_and_labour_context",
+      "first_seen": "2026-11-23T22:06:52Z",
+      "retrieved_at": "2026-12-05T18:50:23Z",
+      "pipeline_version": "collector-2026.11",
+      "original_language": null,
+      "id": "70e3d49afe0dc2206a"
     },
     {
       "title": "Contract workers India: a growing workforce - Industriall union",
@@ -2072,7 +2173,7 @@
       "screening_reason": "incomplete_context",
       "description": "OpenAlex bibliographic lead. Verify the DOI, publisher record and peer-review status independently.",
       "first_seen": "2026-11-20T18:39:50Z",
-      "retrieved_at": "2026-12-05T03:41:57Z",
+      "retrieved_at": "2026-12-05T18:50:23Z",
       "pipeline_version": "collector-2026.11",
       "original_language": null,
       "id": "d134bf12df12a16361"
@@ -2283,7 +2384,7 @@
       "screening_status": "candidate_relevant",
       "screening_reason": "specific_hrdd_policy",
       "first_seen": "2026-11-16T20:35:06Z",
-      "retrieved_at": "2026-12-02T08:06:23Z",
+      "retrieved_at": "2026-12-05T18:50:23Z",
       "pipeline_version": "collector-2026.11",
       "original_language": null,
       "id": "a2e755d57aa4dd175d"
@@ -2309,7 +2410,7 @@
       "screening_status": "candidate_relevant",
       "screening_reason": "governance_and_rights",
       "first_seen": "2026-11-20T03:34:50Z",
-      "retrieved_at": "2026-12-02T08:06:23Z",
+      "retrieved_at": "2026-12-05T18:50:23Z",
       "pipeline_version": "collector-2026.11",
       "original_language": null,
       "id": "58f09ec5fd12a5cb07"
@@ -2337,7 +2438,7 @@
       "screening_reason": "specific_hrdd_policy",
       "description": "OpenAlex bibliographic lead. Verify the DOI, publisher record and peer-review status independently.",
       "first_seen": "2026-11-27T19:31:30Z",
-      "retrieved_at": "2026-12-05T03:41:57Z",
+      "retrieved_at": "2026-12-05T18:50:23Z",
       "pipeline_version": "collector-2026.11",
       "original_language": null,
       "id": "e43fd3445cc32ca9fa"
@@ -2546,7 +2647,7 @@
       "screening_status": "candidate_relevant",
       "screening_reason": "incomplete_context",
       "first_seen": "2026-11-20T03:34:50Z",
-      "retrieved_at": "2026-12-02T08:06:23Z",
+      "retrieved_at": "2026-12-05T18:50:23Z",
       "pipeline_version": "collector-2026.11",
       "original_language": null,
       "id": "dd6e26a6232c9998d8"
@@ -2573,7 +2674,7 @@
       "screening_status": "candidate_relevant",
       "screening_reason": "incomplete_context",
       "first_seen": "2026-11-13T17:54:32Z",
-      "retrieved_at": "2026-12-02T08:06:23Z",
+      "retrieved_at": "2026-12-05T18:50:23Z",
       "pipeline_version": "collector-2026.11",
       "original_language": null,
       "id": "c13cb3dcb80f838374"
@@ -2601,7 +2702,7 @@
       "screening_reason": "specific_hrdd_policy",
       "description": "OpenAlex bibliographic lead. Verify the DOI, publisher record and peer-review status independently.",
       "first_seen": "2026-11-15T17:16:57Z",
-      "retrieved_at": "2026-12-05T03:41:57Z",
+      "retrieved_at": "2026-12-05T18:50:23Z",
       "pipeline_version": "collector-2026.11",
       "original_language": null,
       "id": "f6a3a79dfd74da72f7"
@@ -2812,7 +2913,7 @@
       "screening_status": "candidate_relevant",
       "screening_reason": "specific_hrdd_policy",
       "first_seen": "2026-11-30T23:28:51Z",
-      "retrieved_at": "2026-12-02T08:06:23Z",
+      "retrieved_at": "2026-12-05T18:50:23Z",
       "pipeline_version": "collector-2026.11",
       "original_language": null,
       "id": "ced4e98d376c1a9fff"
@@ -2839,7 +2940,7 @@
       "screening_status": "candidate_relevant",
       "screening_reason": "incomplete_context",
       "first_seen": "2026-11-13T02:43:21Z",
-      "retrieved_at": "2026-12-02T08:06:23Z",
+      "retrieved_at": "2026-12-05T18:50:23Z",
       "pipeline_version": "collector-2026.11",
       "original_language": null,
       "id": "9d5e575ea8275b7a1f"
@@ -2946,7 +3047,7 @@
       "screening_reason": "specific_hrdd_policy",
       "description": "OpenAlex bibliographic lead. Verify the DOI, publisher record and peer-review status independently.",
       "first_seen": "2026-11-15T17:16:57Z",
-      "retrieved_at": "2026-12-05T03:41:57Z",
+      "retrieved_at": "2026-12-05T18:50:23Z",
       "pipeline_version": "collector-2026.11",
       "original_language": null,
       "id": "ac503c9ee84b97b146"
@@ -3241,7 +3342,7 @@
       "screening_reason": "supply_and_labour_context",
       "description": "OpenAlex bibliographic lead. Verify the DOI, publisher record and peer-review status independently.",
       "first_seen": "2026-11-17T04:38:43Z",
-      "retrieved_at": "2026-12-05T03:41:57Z",
+      "retrieved_at": "2026-12-05T18:50:23Z",
       "pipeline_version": "collector-2026.11",
       "original_language": null,
       "id": "7b06f31a9b73c685bb"
@@ -3453,7 +3554,7 @@
       "screening_status": "candidate_relevant",
       "screening_reason": "specific_hrdd_policy",
       "first_seen": "2026-11-20T03:34:50Z",
-      "retrieved_at": "2026-12-02T08:06:23Z",
+      "retrieved_at": "2026-12-05T18:50:23Z",
       "pipeline_version": "collector-2026.11",
       "original_language": null,
       "id": "7dd57c936508fea345"
@@ -3587,7 +3688,7 @@
       "screening_reason": "specific_hrdd_policy",
       "description": "OpenAlex bibliographic lead. Verify the DOI, publisher record and peer-review status independently.",
       "first_seen": "2026-11-13T02:43:21Z",
-      "retrieved_at": "2026-12-05T03:41:57Z",
+      "retrieved_at": "2026-12-05T18:50:23Z",
       "pipeline_version": "collector-2026.11",
       "original_language": null,
       "id": "8b56a5084d393c805b"
@@ -3616,7 +3717,7 @@
       "screening_reason": "specific_hrdd_policy",
       "description": "OpenAlex bibliographic lead. Verify the DOI, publisher record and peer-review status independently.",
       "first_seen": "2026-11-13T02:43:21Z",
-      "retrieved_at": "2026-12-05T03:41:57Z",
+      "retrieved_at": "2026-12-05T18:50:23Z",
       "pipeline_version": "collector-2026.11",
       "original_language": null,
       "id": "83050e8339c0c761ea"
@@ -4064,7 +4165,7 @@
       "screening_status": "candidate_relevant",
       "screening_reason": "specific_hrdd_policy",
       "first_seen": "2026-11-09T07:04:36Z",
-      "retrieved_at": "2026-12-02T08:06:23Z",
+      "retrieved_at": "2026-12-05T18:50:23Z",
       "pipeline_version": "collector-2026.11",
       "original_language": null,
       "id": "dcb5b5b34ccab56262"
@@ -4276,7 +4377,7 @@
       "screening_reason": "specific_hrdd_policy",
       "description": "OpenAlex bibliographic lead. Verify the DOI, publisher record and peer-review status independently.",
       "first_seen": "2026-11-08T16:39:15Z",
-      "retrieved_at": "2026-12-05T03:41:57Z",
+      "retrieved_at": "2026-12-05T18:50:23Z",
       "pipeline_version": "collector-2026.11",
       "original_language": null,
       "id": "fb29fe1decad1107d1"
@@ -4303,7 +4404,7 @@
       "screening_reason": "incomplete_context",
       "description": "OpenAlex bibliographic lead. Verify the DOI, publisher record and peer-review status independently.",
       "first_seen": "2026-11-18T18:55:06Z",
-      "retrieved_at": "2026-12-05T03:41:57Z",
+      "retrieved_at": "2026-12-05T18:50:23Z",
       "pipeline_version": "collector-2026.11",
       "original_language": null,
       "id": "e50ae56b2f3ff749a6"
@@ -4384,7 +4485,7 @@
       "screening_status": "candidate_relevant",
       "screening_reason": "incomplete_context",
       "first_seen": "2026-11-23T22:06:52Z",
-      "retrieved_at": "2026-12-03T12:43:52Z",
+      "retrieved_at": "2026-12-05T18:50:23Z",
       "pipeline_version": "collector-2026.11",
       "original_language": null,
       "id": "ea00ad50dba5256629"
@@ -4410,7 +4511,7 @@
       "screening_status": "candidate_relevant",
       "screening_reason": "incomplete_context",
       "first_seen": "2026-11-14T16:39:48Z",
-      "retrieved_at": "2026-12-03T12:43:52Z",
+      "retrieved_at": "2026-12-05T18:50:23Z",
       "pipeline_version": "collector-2026.11",
       "original_language": null,
       "id": "96cdb9bd0bc664b7ba"
@@ -4436,7 +4537,7 @@
       "screening_status": "candidate_relevant",
       "screening_reason": "incomplete_context",
       "first_seen": "2026-11-14T02:31:13Z",
-      "retrieved_at": "2026-12-03T12:43:52Z",
+      "retrieved_at": "2026-12-05T18:50:23Z",
       "pipeline_version": "collector-2026.11",
       "original_language": null,
       "id": "fb18efa2b3303d3f09"
@@ -4515,7 +4616,7 @@
       "screening_reason": "incomplete_context",
       "description": "OpenAlex bibliographic lead. Verify the DOI, publisher record and peer-review status independently.",
       "first_seen": "2026-11-30T23:28:51Z",
-      "retrieved_at": "2026-12-05T03:41:57Z",
+      "retrieved_at": "2026-12-05T18:50:23Z",
       "pipeline_version": "collector-2026.11",
       "original_language": null,
       "id": "b4beebdaea963fbcd7"
@@ -4623,7 +4724,7 @@
       "screening_reason": "supply_and_labour_context",
       "description": "OpenAlex bibliographic lead. Verify the DOI, publisher record and peer-review status independently.",
       "first_seen": "2026-11-08T16:39:15Z",
-      "retrieved_at": "2026-12-05T03:41:57Z",
+      "retrieved_at": "2026-12-05T18:50:23Z",
       "pipeline_version": "collector-2026.11",
       "original_language": null,
       "id": "efb8512b4fb494c001"
@@ -4706,7 +4807,7 @@
       "screening_reason": "specific_hrdd_policy",
       "description": "OpenAlex bibliographic lead. Verify the DOI, publisher record and peer-review status independently.",
       "first_seen": "2026-11-08T16:39:15Z",
-      "retrieved_at": "2026-12-05T03:41:57Z",
+      "retrieved_at": "2026-12-05T18:50:23Z",
       "pipeline_version": "collector-2026.11",
       "original_language": null,
       "id": "9da7ad65226cd45d0a"
@@ -4922,7 +5023,7 @@
       "screening_reason": "governance_and_rights",
       "description": "OpenAlex bibliographic lead. Verify the DOI, publisher record and peer-review status independently.",
       "first_seen": "2026-11-15T17:16:57Z",
-      "retrieved_at": "2026-12-05T03:41:57Z",
+      "retrieved_at": "2026-12-05T18:50:23Z",
       "pipeline_version": "collector-2026.11",
       "original_language": null,
       "id": "cbd4981a04e2357d9b"
@@ -4949,7 +5050,7 @@
       "screening_reason": "incomplete_context",
       "description": "OpenAlex bibliographic lead. Verify the DOI, publisher record and peer-review status independently.",
       "first_seen": "2026-11-15T17:16:57Z",
-      "retrieved_at": "2026-12-05T03:41:57Z",
+      "retrieved_at": "2026-12-05T18:50:23Z",
       "pipeline_version": "collector-2026.11",
       "original_language": null,
       "id": "964767eb819fc29f2b"
@@ -5004,7 +5105,7 @@
       "screening_status": "candidate_relevant",
       "screening_reason": "incomplete_context",
       "first_seen": "2026-11-20T03:34:50Z",
-      "retrieved_at": "2026-12-03T12:43:52Z",
+      "retrieved_at": "2026-12-05T18:50:23Z",
       "pipeline_version": "collector-2026.11",
       "original_language": null,
       "id": "fe384b4e9567cb7cee"
@@ -5031,7 +5132,7 @@
       "screening_status": "candidate_relevant",
       "screening_reason": "incomplete_context",
       "first_seen": "2026-11-26T04:13:40Z",
-      "retrieved_at": "2026-11-28T04:01:45Z",
+      "retrieved_at": "2026-12-05T18:50:23Z",
       "pipeline_version": "collector-2026.11",
       "original_language": null,
       "id": "6685cc82cca8501c4a"
@@ -5058,7 +5159,7 @@
       "screening_reason": "incomplete_context",
       "description": "OpenAlex bibliographic lead. Verify the DOI, publisher record and peer-review status independently.",
       "first_seen": "2026-11-10T04:12:25Z",
-      "retrieved_at": "2026-12-05T03:41:57Z",
+      "retrieved_at": "2026-12-05T18:50:23Z",
       "pipeline_version": "collector-2026.11",
       "original_language": null,
       "id": "d990fcdd58ae6910e9"
@@ -5086,7 +5187,7 @@
       "screening_reason": "incomplete_context",
       "description": "OpenAlex bibliographic lead. Verify the DOI, publisher record and peer-review status independently.",
       "first_seen": "2026-12-03T12:43:52Z",
-      "retrieved_at": "2026-12-05T03:41:57Z",
+      "retrieved_at": "2026-12-05T18:50:23Z",
       "pipeline_version": "collector-2026.11",
       "original_language": null,
       "id": "cd2b890d9a0b945b9b"
@@ -5114,7 +5215,7 @@
       "screening_reason": "supply_and_labour_context",
       "description": "OpenAlex bibliographic lead. Verify the DOI, publisher record and peer-review status independently.",
       "first_seen": "2026-11-20T18:39:50Z",
-      "retrieved_at": "2026-12-05T03:41:57Z",
+      "retrieved_at": "2026-12-05T18:50:23Z",
       "pipeline_version": "collector-2026.11",
       "original_language": null,
       "id": "095ab2544c7e0c4125"
@@ -5143,7 +5244,7 @@
       "screening_reason": "incomplete_context",
       "description": "OpenAlex bibliographic lead. Verify the DOI, publisher record and peer-review status independently.",
       "first_seen": "2026-11-08T16:39:15Z",
-      "retrieved_at": "2026-12-05T03:41:57Z",
+      "retrieved_at": "2026-12-05T18:50:23Z",
       "pipeline_version": "collector-2026.11",
       "original_language": null,
       "id": "cb1ce28991bf744ec1"
@@ -5172,7 +5273,7 @@
       "screening_reason": "incomplete_context",
       "description": "OpenAlex bibliographic lead. Verify the DOI, publisher record and peer-review status independently.",
       "first_seen": "2026-11-08T16:39:15Z",
-      "retrieved_at": "2026-12-05T03:41:57Z",
+      "retrieved_at": "2026-12-05T18:50:23Z",
       "pipeline_version": "collector-2026.11",
       "original_language": null,
       "id": "5edec64313a47a63c2"
@@ -5227,7 +5328,7 @@
       "screening_status": "candidate_relevant",
       "screening_reason": "specific_hrdd_policy",
       "first_seen": "2026-11-22T17:55:44Z",
-      "retrieved_at": "2026-12-03T12:43:52Z",
+      "retrieved_at": "2026-12-05T18:50:23Z",
       "pipeline_version": "collector-2026.11",
       "original_language": null,
       "id": "6fcf787cac3e8704f1"
@@ -5254,7 +5355,7 @@
       "screening_reason": "incomplete_context",
       "description": "OpenAlex bibliographic lead. Verify the DOI, publisher record and peer-review status independently.",
       "first_seen": "2026-11-08T16:39:15Z",
-      "retrieved_at": "2026-12-05T03:41:57Z",
+      "retrieved_at": "2026-12-05T18:50:23Z",
       "pipeline_version": "collector-2026.11",
       "original_language": null,
       "id": "d97c1549bbb5fdeea5"
@@ -5281,7 +5382,7 @@
       "screening_status": "candidate_relevant",
       "screening_reason": "supply_and_labour_context",
       "first_seen": "2026-11-28T18:18:56Z",
-      "retrieved_at": "2026-12-03T12:43:52Z",
+      "retrieved_at": "2026-12-05T18:50:23Z",
       "pipeline_version": "collector-2026.11",
       "original_language": null,
       "id": "6d00bc3b422c838fc4"
@@ -5308,7 +5409,7 @@
       "screening_status": "candidate_relevant",
       "screening_reason": "supply_and_labour_context",
       "first_seen": "2026-11-21T17:40:32Z",
-      "retrieved_at": "2026-12-02T08:06:23Z",
+      "retrieved_at": "2026-12-05T18:50:23Z",
       "pipeline_version": "collector-2026.11",
       "original_language": null,
       "id": "4d41bcb622d9d3d5c1"
@@ -5418,7 +5519,7 @@
       "screening_status": "candidate_relevant",
       "screening_reason": "incomplete_context",
       "first_seen": "2026-11-21T17:40:32Z",
-      "retrieved_at": "2026-12-02T08:06:23Z",
+      "retrieved_at": "2026-12-05T18:50:23Z",
       "pipeline_version": "collector-2026.11",
       "original_language": null,
       "id": "afc4414df034de6b20"
@@ -5445,7 +5546,7 @@
       "screening_reason": "incomplete_context",
       "description": "OpenAlex bibliographic lead. Verify the DOI, publisher record and peer-review status independently.",
       "first_seen": "2026-11-13T02:43:21Z",
-      "retrieved_at": "2026-12-05T03:41:57Z",
+      "retrieved_at": "2026-12-05T18:50:23Z",
       "pipeline_version": "collector-2026.11",
       "original_language": null,
       "id": "941a9d30061bfc2567"
@@ -5499,7 +5600,7 @@
       "screening_status": "candidate_relevant",
       "screening_reason": "governance_and_rights",
       "first_seen": "2026-11-26T04:13:40Z",
-      "retrieved_at": "2026-12-03T12:43:52Z",
+      "retrieved_at": "2026-12-05T18:50:23Z",
       "pipeline_version": "collector-2026.11",
       "original_language": null,
       "id": "4b67b25054f795870c"
@@ -5578,7 +5679,7 @@
       "screening_status": "candidate_relevant",
       "screening_reason": "incomplete_context",
       "first_seen": "2026-11-23T22:06:52Z",
-      "retrieved_at": "2026-12-03T12:43:52Z",
+      "retrieved_at": "2026-12-05T18:50:23Z",
       "pipeline_version": "collector-2026.11",
       "original_language": null,
       "id": "6a48b4d2aeb6e4cb3e"
@@ -5604,7 +5705,7 @@
       "screening_status": "candidate_relevant",
       "screening_reason": "incomplete_context",
       "first_seen": "2026-11-22T17:55:44Z",
-      "retrieved_at": "2026-12-03T12:43:52Z",
+      "retrieved_at": "2026-12-05T18:50:23Z",
       "pipeline_version": "collector-2026.11",
       "original_language": null,
       "id": "5b854c9eea170ed193"
@@ -5658,7 +5759,7 @@
       "screening_status": "candidate_relevant",
       "screening_reason": "supply_and_labour_context",
       "first_seen": "2026-11-27T04:21:11Z",
-      "retrieved_at": "2026-12-02T08:06:23Z",
+      "retrieved_at": "2026-12-05T18:50:23Z",
       "pipeline_version": "collector-2026.11",
       "original_language": null,
       "id": "f90eda9836252dfdd1"
@@ -5740,7 +5841,7 @@
       "screening_status": "candidate_relevant",
       "screening_reason": "incomplete_context",
       "first_seen": "2026-11-11T17:12:12Z",
-      "retrieved_at": "2026-12-05T03:41:57Z",
+      "retrieved_at": "2026-12-05T18:50:23Z",
       "pipeline_version": "collector-2026.11",
       "original_language": "en",
       "id": "0faa2d922ec796cbcc"
@@ -5794,7 +5895,7 @@
       "screening_status": "candidate_relevant",
       "screening_reason": "incomplete_context",
       "first_seen": "2026-11-20T03:34:50Z",
-      "retrieved_at": "2026-12-02T08:06:23Z",
+      "retrieved_at": "2026-12-05T18:50:23Z",
       "pipeline_version": "collector-2026.11",
       "original_language": null,
       "id": "5ee1e4028a13346d2c"
@@ -5820,7 +5921,7 @@
       "screening_status": "candidate_relevant",
       "screening_reason": "incomplete_context",
       "first_seen": "2026-11-22T17:55:44Z",
-      "retrieved_at": "2026-12-03T12:43:52Z",
+      "retrieved_at": "2026-12-05T18:50:23Z",
       "pipeline_version": "collector-2026.11",
       "original_language": null,
       "id": "32c5163319d364241b"
@@ -5875,7 +5976,7 @@
       "screening_status": "candidate_relevant",
       "screening_reason": "specific_hrdd_policy",
       "first_seen": "2026-11-20T03:34:50Z",
-      "retrieved_at": "2026-12-02T08:06:23Z",
+      "retrieved_at": "2026-12-05T18:50:23Z",
       "pipeline_version": "collector-2026.11",
       "original_language": null,
       "id": "0d051413f48f9610c0"
@@ -5902,7 +6003,7 @@
       "screening_reason": "incomplete_context",
       "description": "OpenAlex bibliographic lead. Verify the DOI, publisher record and peer-review status independently.",
       "first_seen": "2026-11-10T04:12:25Z",
-      "retrieved_at": "2026-12-05T03:41:57Z",
+      "retrieved_at": "2026-12-05T18:50:23Z",
       "pipeline_version": "collector-2026.11",
       "original_language": null,
       "id": "eb8f3172a68d1e8ed8"
@@ -5955,7 +6056,7 @@
       "screening_status": "candidate_relevant",
       "screening_reason": "incomplete_context",
       "first_seen": "2026-12-03T12:43:52Z",
-      "retrieved_at": "2026-12-03T12:43:52Z",
+      "retrieved_at": "2026-12-05T18:50:23Z",
       "pipeline_version": "collector-2026.11",
       "original_language": null,
       "id": "30f4b0bcb1c9b3bb2d"
@@ -5982,7 +6083,7 @@
       "screening_status": "candidate_relevant",
       "screening_reason": "supply_and_labour_context",
       "first_seen": "2026-11-22T17:55:44Z",
-      "retrieved_at": "2026-12-03T12:43:52Z",
+      "retrieved_at": "2026-12-05T18:50:23Z",
       "pipeline_version": "collector-2026.11",
       "original_language": null,
       "id": "df0659f61fad1b162a"
@@ -6037,7 +6138,7 @@
       "screening_reason": "specific_hrdd_policy",
       "description": "OpenAlex bibliographic lead. Verify the DOI, publisher record and peer-review status independently.",
       "first_seen": "2026-11-08T16:39:15Z",
-      "retrieved_at": "2026-12-05T03:41:57Z",
+      "retrieved_at": "2026-12-05T18:50:23Z",
       "pipeline_version": "collector-2026.11",
       "original_language": null,
       "id": "f7bcb01d51c5e09730"
@@ -6091,7 +6192,7 @@
       "screening_status": "candidate_relevant",
       "screening_reason": "specific_hrdd_policy",
       "first_seen": "2026-11-08T10:18:54Z",
-      "retrieved_at": "2026-12-02T08:06:23Z",
+      "retrieved_at": "2026-12-05T18:50:23Z",
       "pipeline_version": "collector-2026.11",
       "original_language": null,
       "id": "7be161a2a49c7ce0de"
@@ -6143,7 +6244,7 @@
       "screening_status": "candidate_relevant",
       "screening_reason": "incomplete_context",
       "first_seen": "2026-11-08T10:18:54Z",
-      "retrieved_at": "2026-12-03T12:43:52Z",
+      "retrieved_at": "2026-12-05T18:50:23Z",
       "pipeline_version": "collector-2026.11",
       "original_language": null,
       "id": "3cd8dec5e20cf3361d"
@@ -6260,9 +6361,9 @@
       "title": "Chinese workers test EU forced-labour rules as trade dispute deepens - EU Today",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1scFBPNkk0ZVFmNHYxRE82ZGk2QUZ3clc3WXVvRnQ3Vi14Y3ZndDd1dkxlTXA3VE51TXI5MXh0aE1ZY3l4UjNjeDNPdlBLWlFJTUlWYnRUeHdISW9uZmNsLTBYam9scnRiaERZVkJiV0lZUXZ6anQ0?oc=5",
       "published_at": "2026-08-27T07:00:00Z",
-      "source": "European forced labour & product rules",
-      "source_id": "forced-labour",
-      "discovery_query_id": "forced-labour",
+      "source": "Grievances, unions & remedy",
+      "source_id": "remedy",
+      "discovery_query_id": "remedy",
       "publisher_hint": "EU Today",
       "publisher_provenance": "google_news_rss_unverified",
       "publisher_verified": false,
@@ -6270,14 +6371,14 @@
       "kind": "discovery",
       "evidence_status": "Unverified discovery",
       "topics": [
-        "forced-labour"
+        "worker-voice"
       ],
       "description": "News lead collected from a public feed.",
       "screening_version": "keywords-2.1.1",
       "screening_status": "candidate_relevant",
       "screening_reason": "incomplete_context",
       "first_seen": "2026-11-21T17:40:32Z",
-      "retrieved_at": "2026-12-03T12:43:52Z",
+      "retrieved_at": "2026-12-05T18:50:23Z",
       "pipeline_version": "collector-2026.11",
       "original_language": null,
       "id": "ec82f4184ddd7810b3"
@@ -6304,7 +6405,7 @@
       "screening_status": "candidate_relevant",
       "screening_reason": "specific_hrdd_policy",
       "first_seen": "2026-11-23T22:06:52Z",
-      "retrieved_at": "2026-12-03T12:43:52Z",
+      "retrieved_at": "2026-12-05T18:50:23Z",
       "pipeline_version": "collector-2026.11",
       "original_language": null,
       "id": "27dde656205281cbd4"
@@ -6333,7 +6434,7 @@
       "screening_reason": "specific_hrdd_policy",
       "description": "OpenAlex bibliographic lead. Verify the DOI, publisher record and peer-review status independently.",
       "first_seen": "2026-12-03T12:43:52Z",
-      "retrieved_at": "2026-12-05T03:41:57Z",
+      "retrieved_at": "2026-12-05T18:50:23Z",
       "pipeline_version": "collector-2026.11",
       "original_language": null,
       "id": "501708e73b96dcfb72"
@@ -6359,7 +6460,7 @@
       "screening_status": "candidate_relevant",
       "screening_reason": "specific_hrdd_policy",
       "first_seen": "2026-11-26T04:13:40Z",
-      "retrieved_at": "2026-12-02T08:06:23Z",
+      "retrieved_at": "2026-12-05T18:50:23Z",
       "pipeline_version": "collector-2026.11",
       "original_language": null,
       "id": "12caad0b1e339efb77"
@@ -6414,7 +6515,7 @@
       "screening_reason": "supply_and_labour_context",
       "description": "OpenAlex bibliographic lead. Verify the DOI, publisher record and peer-review status independently.",
       "first_seen": "2026-11-08T16:39:15Z",
-      "retrieved_at": "2026-12-05T03:41:57Z",
+      "retrieved_at": "2026-12-05T18:50:23Z",
       "pipeline_version": "collector-2026.11",
       "original_language": null,
       "id": "9e0bfa9585c4c51b16"
@@ -6442,7 +6543,7 @@
       "screening_reason": "governance_and_rights",
       "description": "OpenAlex bibliographic lead. Verify the DOI, publisher record and peer-review status independently.",
       "first_seen": "2026-11-14T16:39:48Z",
-      "retrieved_at": "2026-12-05T03:41:57Z",
+      "retrieved_at": "2026-12-05T18:50:23Z",
       "pipeline_version": "collector-2026.11",
       "original_language": null,
       "id": "5c63123b3c22b48f68"
@@ -6469,170 +6570,56 @@
       "screening_status": "candidate_relevant",
       "screening_reason": "incomplete_context",
       "first_seen": "2026-11-20T03:34:50Z",
-      "retrieved_at": "2026-12-02T08:06:23Z",
+      "retrieved_at": "2026-12-05T18:50:23Z",
       "pipeline_version": "collector-2026.11",
       "original_language": null,
       "id": "39ddb1d0b3be5678de"
-    },
-    {
-      "title": "The African Human Rights Revolution",
-      "url": "https://doi.org/10.5281/zenodo.22004155",
-      "published_at": "2026-08-19T00:00:00Z",
-      "source": "OpenAlex · Research: human rights and global value chains",
-      "source_id": "openalex-human-rights",
-      "discovery_query_id": "openalex-human-rights",
-      "publisher_hint": "Zenodo (CERN European Organization for Nuclear Research)",
-      "publisher_verified": false,
-      "canonical_url": null,
-      "publisher_provenance": "openalex_source_venue_metadata",
-      "kind": "academic",
-      "evidence_status": "Bibliographic record",
-      "topics": [
-        "research"
-      ],
-      "doi": "10.5281/zenodo.22004155",
-      "screening_version": "keywords-2.1.1",
-      "screening_status": "candidate_relevant",
-      "screening_reason": "incomplete_context",
-      "description": "OpenAlex bibliographic lead. Verify the DOI, publisher record and peer-review status independently.",
-      "first_seen": "2026-12-05T03:41:57Z",
-      "retrieved_at": "2026-12-05T03:41:57Z",
-      "pipeline_version": "collector-2026.11",
-      "original_language": null,
-      "id": "638592c4b9697d2a45"
-    },
-    {
-      "title": "The US Calls for CSDDD and CSRD Concessions. “Now it's time for the EU to deliver.” - Ropes & Gray",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOWWJTVi0wWk0taG5CTW03YmF4WEVQUlpRenl4cFZRaEVYbDZlamFKcGljdWdkSTZRbUZtSmJvZExJSWhTQzVZY2NBZHB1elV4OUtMNjdMdEw1RHBhcFVzOEsySVVjSmpHYmszaDV3WXhrVU9Rdy1CLVY0N2tVenVXc2xYclZFak5LcTktc3ZpeVFqWWNvTklGRFdpZTRuUTZMbWdGaEZscHR3Y3NxXzE1YUw0OFN1NlRZck9GS0EycjN6cHdabm95bzZjd0hCY2ZtMjkwMlNKM1N0WFk?oc=5",
-      "published_at": "2026-08-17T07:00:00Z",
-      "source": "EU due diligence & supply chain law",
-      "source_id": "eu-policy",
-      "discovery_query_id": "eu-policy",
-      "publisher_hint": "Ropes & Gray",
-      "publisher_provenance": "google_news_rss_unverified",
-      "publisher_verified": false,
-      "canonical_url": null,
-      "kind": "discovery",
-      "evidence_status": "Unverified discovery",
-      "topics": [
-        "policy"
-      ],
-      "description": "News lead collected from a public feed.",
-      "screening_version": "keywords-2.1.1",
-      "screening_status": "candidate_relevant",
-      "screening_reason": "specific_hrdd_policy",
-      "first_seen": "2026-11-20T03:34:50Z",
-      "retrieved_at": "2026-12-02T08:06:23Z",
-      "pipeline_version": "collector-2026.11",
-      "original_language": null,
-      "id": "c4e5b25f1b320a2651"
-    },
-    {
-      "title": "A governance and management framework for addressing modern slavery risk in multi-tier supply chains",
-      "url": "https://doi.org/10.1007/s10997-026-09808-9",
-      "published_at": "2026-08-17T00:00:00Z",
-      "source": "OpenAlex · Research: supplier governance and labour standards",
-      "source_id": "openalex-supplier-governance",
-      "discovery_query_id": "openalex-supplier-governance",
-      "publisher_hint": "Journal of Management & Governance",
-      "publisher_verified": false,
-      "canonical_url": null,
-      "publisher_provenance": "openalex_source_venue_metadata",
-      "kind": "academic",
-      "evidence_status": "Bibliographic record",
-      "topics": [
-        "forced-labour",
-        "network",
-        "research"
-      ],
-      "doi": "10.1007/s10997-026-09808-9",
-      "screening_version": "keywords-2.1.1",
-      "screening_status": "candidate_relevant",
-      "screening_reason": "supply_and_labour_context",
-      "description": "OpenAlex bibliographic lead. Verify the DOI, publisher record and peer-review status independently.",
-      "first_seen": "2026-11-08T16:39:15Z",
-      "retrieved_at": "2026-12-05T03:41:57Z",
-      "pipeline_version": "collector-2026.11",
-      "original_language": null,
-      "id": "7ea7a0fca7da36f7ba"
-    },
-    {
-      "title": "Ireland Advances Supply Chain Due Diligence Legislation - Legal 500",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX0FtUThKRzhxUlVOaUUtNDhmc3czTVFzdUowX0todUMwUkhuOUFhNXJpYkxKY2NHellXNjhOaEtMb241eks2THlOUFR2TmdpTkMxUFNVYjlIREhCMTF1ZkdPR2Jfa3ItT1hraVBhdjVjcklEQ2ptcl9DYnVLbmZRWGZnZlFqM2ZTRzAybDdGSi1VaDRucEVzRlBaTzVnRnBob0dqM0xmcExVb3V4OFdublRCOA?oc=5",
-      "published_at": "2026-08-13T07:00:00Z",
-      "source": "EU due diligence & supply chain law",
-      "source_id": "eu-policy",
-      "discovery_query_id": "eu-policy",
-      "publisher_hint": "Legal 500",
-      "publisher_provenance": "google_news_rss_unverified",
-      "publisher_verified": false,
-      "canonical_url": null,
-      "kind": "discovery",
-      "evidence_status": "Unverified discovery",
-      "topics": [
-        "network",
-        "policy"
-      ],
-      "description": "News lead collected from a public feed.",
-      "screening_version": "keywords-2.1.1",
-      "screening_status": "candidate_relevant",
-      "screening_reason": "incomplete_context",
-      "first_seen": "2026-11-21T17:40:32Z",
-      "retrieved_at": "2026-12-02T08:06:23Z",
-      "pipeline_version": "collector-2026.11",
-      "original_language": null,
-      "id": "5a42406591a1f5d90e"
     }
   ],
   "warnings": [
-    "eu-policy: HTTPError (see source connectivity and format)",
-    "forced-labour: HTTPError (see source connectivity and format)",
-    "worker-rights: HTTPError (see source connectivity and format)",
-    "remedy: HTTPError (see source connectivity and format)",
-    "accountability: HTTPError (see source connectivity and format)",
-    "oecd-ilo: HTTPError (see source connectivity and format)"
+    "academic-labour: HTTPError (see source connectivity and format)"
   ],
   "retrieval_quality": {
     "screening_version": "keywords-2.1.1",
-    "candidate_count": 183,
-    "accepted_observations": 53,
-    "excluded_observations": 130,
-    "received_items": 351,
-    "unique_accepted_observations": 47,
-    "duplicate_observations": 6,
-    "new_archived_records": 1,
+    "candidate_count": 309,
+    "accepted_observations": 139,
+    "excluded_observations": 170,
+    "received_items": 829,
+    "unique_accepted_observations": 128,
+    "duplicate_observations": 11,
+    "new_archived_records": 5,
     "retained_records": 240,
     "academic_records_accepted": 50,
     "source_counts": [
       {
         "id": "eu-policy",
-        "status": "failed",
-        "items": 0
+        "status": "ok",
+        "items": 27
       },
       {
         "id": "forced-labour",
-        "status": "failed",
-        "items": 0
+        "status": "ok",
+        "items": 40
       },
       {
         "id": "worker-rights",
-        "status": "failed",
-        "items": 0
+        "status": "ok",
+        "items": 4
       },
       {
         "id": "remedy",
-        "status": "failed",
-        "items": 0
+        "status": "ok",
+        "items": 6
       },
       {
         "id": "accountability",
-        "status": "failed",
-        "items": 0
+        "status": "ok",
+        "items": 3
       },
       {
         "id": "oecd-ilo",
-        "status": "failed",
-        "items": 0
+        "status": "ok",
+        "items": 6
       },
       {
         "id": "ec-press-corner",
@@ -6656,7 +6643,7 @@
       },
       {
         "id": "academic-labour",
-        "status": "ok",
+        "status": "failed",
         "items": 0
       },
       {
@@ -6670,7 +6657,7 @@
         "items": 26
       }
     ],
-    "candidate_archive_total": 1321,
+    "candidate_archive_total": 1328,
     "scope": "bounded news, official feed and bibliographic result windows"
   }
 }
