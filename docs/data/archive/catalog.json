@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "total_records": 365,
+  "total_records": 368,
   "scope": "public_metadata_only_not_verified_incidents",
   "months": [
     {
       "month": "2026-12",
-      "records": 50,
+      "records": 53,
       "files": [
         {
           "file": "2026-12-0001.json",
-          "records": 50,
-          "sha256": "26637e1ca3802ca3f80de98059862b01beae99260aafe5b8d296faf14d90bda4"
+          "records": 53,
+          "sha256": "ed5fc49fdc0fd4e77e6806a50f239a2aba74777df92cff1fc51f4e9a632f3fe8"
         }
       ]
     },
