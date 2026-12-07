@@ -2,7 +2,7 @@
   "schema_version": 1,
   "format": "jsonl-monthly",
   "public_metadata_only": true,
-  "total_records": 363,
+  "total_records": 365,
   "partition_count": 2,
   "partitions": [
     {
@@ -13,11 +13,11 @@
     },
     {
       "file": "2026-12.jsonl",
-      "records": 48,
-      "sha256": "6eea97420e9a69003e4fe0bf2196f256653bd7ced0d1c9f63d782a806cfa39ff",
-      "bytes": 62236
+      "records": 50,
+      "sha256": "c687e9db25c9a5308a6ffd3ad43dd0ece63ed6d1736ddd221565ca2e845945e3",
+      "bytes": 65045
     }
   ],
   "event_linkage": "manual_review_only",
-  "updated_at": "2026-12-06T18:47:17Z"
+  "updated_at": "2026-12-07T03:39:16Z"
 }
