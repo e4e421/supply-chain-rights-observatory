@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "total_records": 372,
+  "total_records": 378,
   "partition_count": 2,
-  "updated_at": "2026-12-10T00:59:18Z",
+  "updated_at": "2026-12-11T03:39:16Z",
   "event_linkage": "manual_review_only",
   "archive_url": "https://github.com/e4e421/supply-chain-rights-observatory/tree/main/data/archive"
 }
